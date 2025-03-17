@@ -7,7 +7,13 @@ source: https://www.iata.org/en/services/codes/
 The directory is updated daily.
 source: https://www.iata.org/en/publications/manuals/airline-coding-directory/ 
 
-# How are flight numbers created? Does "AA101" follows a pattern or is it arbitrary?
+# Search IATA 2-character code
+Find out the 2-letter code of an airline or identify to which airline a 2-letter code corresponds. 
+https://www.iata.org/en/publications/directories/code-search/?airline.search=AR
+
+NOTE: It's also possible to have a 2-letter code with a **number**: e.g. 2L for Helvetic Airways AG (Switzerland)
+
+## How are flight numbers created? Does "AA101" follows a pattern or is it arbitrary?
 source: https://www.euclaim.com/blog/flight-numbers-explained-where-do-flight-numbers-come-from#:~:text=Flight%20numbers%20are%20technically%20a,a%20flight%20faced%20an%20incident. 
 source: https://www.linkedin.com/pulse/flight-numbers-olivier-freiberger-olx8e/  
 
@@ -32,8 +38,6 @@ Airline Code
 It is also possible to make a query about a specific flight number, consisting of a maximum of 7
 letters and digits (2-3 letters followed by 1-4 digits with an optional letter as a suffix).
 source: https://www.slots-austria.com/jart/prj3/sca/uploads/data-uploads/downloads/e)%20Miscellanious/overall/SCR,%20SIR%20Quick%20Guide.pdf 
-
-NOTE: It's also possible to have a 2-letter code with a **number**: e.g. 2L for Helvetic Airways AG (Switzerland)
 
 
 
