@@ -1,0 +1,22 @@
+# UUID vs ID
+- An auto-generated database ID is a simple and quick solution to identifying a resource. However, this option might expose system details (sequential) and is tightly coupled to the database schema which could limit flexibility.
+- A random UUID might be slightly slower to index but offers more security (harder to guess what the next resource could be) and is decoupled from the rest layer.
+Generating a random UUID is simple and quick, so for this application a random UUID is preferred to identify a resource outside of the boundaries of the application, having security in mind.
+
+# DateTime
+- The date and time format is the ISO8601 standard.
+https://www.ionos.com/digitalguide/websites/web-development/iso-8601/ 
+
+# ICAO - IATA codes
+These codes are externally provided. A service could use a client (e.g. Spring OpenFeign) to fetch this data and build its own domain. For this exercise this data is simply represented as enums and the service call is mocked.
+
+
+# Application monitoring
+- To monitor the health of the application Spring Actuator could be introduced.
+
+# Database migrations
+- To manage the database schema, liquibase or flyway could be introduced.
+
+# Validations
+- Due to the simplicity of the model the validations take place in the REST layer, leveraging the capabilities of the Spring Boot framework (fail fast). 
+- In more complex domains, where there could be different entry points (REST, events...) validations could be moved as close as possible to the database (entity) to ensure entity integrity.
