@@ -8,11 +8,11 @@ Generating a random UUID is simple and quick, so for this application a random U
 https://www.ionos.com/digitalguide/websites/web-development/iso-8601/ 
 
 # ICAO - IATA codes
-These codes are externally provided. A service could use a client (e.g. Spring OpenFeign) to fetch this data and build its own domain. For this exercise this data is simply represented as enums and the service call is mocked.
+These codes are externally provided. A service could use a client to fetch this data and build its own domain. For this exercise this data is simply represented as enums and the service call is mocked.
 
 
 # Application monitoring
-- To monitor the health of the application Spring Actuator could be introduced.
+- To monitor the health of the application Spring Actuator/ Micrometer could be introduced (or any other tool that supports application monitoring).
 
 # Database migrations
 - To manage the database schema, liquibase or flyway could be introduced.
