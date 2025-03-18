@@ -1,6 +1,6 @@
 # UUID vs ID
 - An auto-generated database ID is a simple and quick solution to identifying a resource. However, this option might expose system details (sequential) and is tightly coupled to the database schema which could limit flexibility.
-- A random UUID might be slightly slower to index but offers more security (harder to guess what the next resource could be) and is decoupled from the rest layer.
+- A random UUID might be slightly slower to index but offers more security (harder to guess what the next resource could be) and is decoupled from the REST layer.
 Generating a random UUID is simple and quick, so for this application a random UUID is preferred to identify a resource outside of the boundaries of the application, having security in mind.
 
 # DateTime
