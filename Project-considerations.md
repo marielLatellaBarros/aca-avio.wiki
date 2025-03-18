@@ -19,4 +19,4 @@ These codes are externally provided. A service could use a client to fetch this 
 
 # Validations
 - Due to the simplicity of the model the validations take place in the REST layer, leveraging the capabilities of the Spring Boot framework (fail fast). 
-- In more complex domains, where there could be different entry points (REST, events...) validations could be moved as close as possible to the database (entity) to ensure entity integrity.
+- In more complex domains, where there could be different entry points (REST, events...) validations could be moved to a different module to ensure there is one source of truth and avoid duplication (e.g.: https://www.tripled.io/08/10/2022/VocabularyValidation/)
