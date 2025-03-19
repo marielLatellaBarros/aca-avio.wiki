@@ -22,4 +22,4 @@ These codes are externally provided. A service could use a client to fetch this 
 - In more complex domains, where there could be different entry points (REST, events...) validations could be moved to a different module to ensure there is one source of truth and avoid duplication (e.g.: https://www.tripled.io/08/10/2022/VocabularyValidation/)
 
 # Modelling domain properties
-- Business vocabulary is meaningful. When treating a property as a simple String (e.g.: String name) we might be removing meaningful information from it (a "name" in the context of business A could allow to have whitespaces while a name in the context of business B maybe not).  
+- Business vocabulary is rich. When treating a property as a simple String (e.g.: String name) we might be removing important information from it (a "name" in the context of business A could allow to have whitespaces while a name in the context of business B maybe not). Modelling primitives as specific types enriches the concept and encapsulates its business logic.
