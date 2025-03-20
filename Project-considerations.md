@@ -23,3 +23,7 @@ These codes are externally provided. A service could use a client to fetch this 
 
 # Modelling domain properties
 - Business vocabulary is rich. When treating a property as a simple String (e.g.: String name) we might be removing important information from it (a "name" in the context of business A could allow to have whitespaces while a name in the context of business B maybe not). Modelling primitives as specific types enriches the concept and encapsulates its business logic.
+
+# Time constraints
+If time would allow, the following additions could be made to the project:
+- Composite validation: To improve the user experience, if several validations would fail for different reasons it'd add more value to the user to have the reasons in one response.
