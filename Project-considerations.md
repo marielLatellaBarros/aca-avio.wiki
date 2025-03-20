@@ -29,4 +29,5 @@ If time would allow, the following additions could be made to the project:
 - Composite validation: To improve the user experience, if several validations would fail for different reasons it'd add more value to the user to have the reasons (and how to recover) in one response. Currently these are tackled one by one.
 - Integration tests: The application shows integration tests where the service layer and repository are tested together. However, it is good practice to have at least one test that integrates the end-to-end flow.
 - Because the domain is so small a straight forward rest-service-domain structure should be sufficient to separate concerns. In a more complex application, a service would orchestrate between the rest layer, other services/ repositories... and eventually delegate to a domain service/ use case in the domain to execute domain logic.
+- The Spring Data JPA Specification allows to specify criteria to execute queries with operators. This resides in the service layer and could be extracted to its own class.
 
